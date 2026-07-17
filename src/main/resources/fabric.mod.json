@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "obvious_natural_shrieker",
+	"version": "${version}",
+	"name": "Obvious Natural Shrieker",
+	"description": "This mod makes naturally-generating Sculk Shriekers more obvious.",
+	"authors": [
+		"Power Trip Labs"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/obvious-natural-shrieker",
+		"issues": "https://github.com/Power-Trip-Labs/obvious-natural-shrieker/issues",
+		"sources": "https://github.com/Power-Trip-Labs/obvious-natural-shrieker"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/obvious_natural_shrieker/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"powertrip.obvious_natural_shrieker.ObviousNaturalShrieker"
+		],
+		"client": [
+			"powertrip.obvious_natural_shrieker.client.ObviousNaturalShriekerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.13.3",
+		"minecraft": ">=1.19-alpha.22.13.a",
+		"java": ">=17",
+		"fabric": "*"
+	}
+}
